@@ -1,0 +1,9 @@
+.block{
+    display:block;
+    background-color:burlywood ;
+    border: 2px solid black ;
+    padding: 100px;
+    margin: 10px;
+    width: 400px;
+
+}
